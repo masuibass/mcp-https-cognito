@@ -1,0 +1,21 @@
+[package]
+name = "mcp-https-cognito-common"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+aes-gcm.workspace = true
+scrypt.workspace = true
+hmac.workspace = true
+sha2.workspace = true
+subtle.workspace = true
+base64.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+url.workspace = true
+aws-sdk-secretsmanager.workspace = true
+aws-sdk-cognitoidentityprovider.workspace = true
+aws-config.workspace = true
+tokio = { workspace = true, features = ["sync"] }
