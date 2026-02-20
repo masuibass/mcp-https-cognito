@@ -1,0 +1,27 @@
+# Rust
+target/
+
+# Node.js
+node_modules/
+cdk/node_modules/
+
+# CDK
+cdk.out/
+cdk/cdk.out/
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Environment
+.env
+.env.local
+
+# Build artifacts
+*.js.map
+*.d.ts
+!cdk/bin/*.ts
+!cdk/lib/**/*.ts
